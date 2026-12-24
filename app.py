@@ -54,10 +54,13 @@ def search(q, limit=10, offset=0):
         "Accept": "text/x-component",
         "Next-Action": ACTION,
     }).decode("utf-8", "ignore")
-    for line in raw.splitlines():  # RSC flight rows; row 1 holds the result
-        if line.startswith("1:"):
-            hits = json.loads(line[2:])["hits"]
-            return hits["found"], [summarize_hit(h) for h in hits["hit"]]
+    # RSC flight stream: result object may start mid-line (after template
+    # chunks, no newline). Locate '{"status"' and decode one JSON value.
+    idx = raw.find('{"status"')
+    if idx >= 0:
+        obj, _ = json.JSONDecoder().raw_decode(raw[idx:])
+        hits = obj["hits"]
+        return hits["found"], [summarize_hit(h) for h in hits["hit"]]
     raise RuntimeError("unexpected upstream search response")
 
 

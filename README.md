@@ -53,6 +53,15 @@ Response shape (`/files`):
 }
 ```
 
+## School equipment assets
+
+`assets/` contains a school-needs sweep run through this API: 27 planned items
+(chemistry lab, biology/medicine, health/drugs, earth science), 23 downloaded
+(smallest mesh file per matched entry, sizes verified), 4 with no NIH 3D match
+(bunsen burner, mortar, thermometer, volcano). Full mapping with licenses in
+`assets/README.md` / `assets/manifest.json`. Note some matches are loose
+(e.g. "eruption" → hydroxychloroquine molecule) — titles in the manifest show this.
+
 ## How it works
 
 The old NIH 3D API (`api.data.gov/nih/3dprint`) is dead (301 → 404). The current site is
