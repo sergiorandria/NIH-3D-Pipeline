@@ -222,10 +222,10 @@
     "title": "Human Heart 3d Model",
     "license": "Public Domain",
     "url": "https://3d.nih.gov/entries/3DPX-022787",
-    "file": "heart-nih3d.obj",
-    "format": "obj",
-    "size_bytes": 16430484,
-    "path": "assets/biology-medicine/human-heart__3DPX-022787/heart-nih3d.obj"
+    "file": "heart-nih3d.glb",
+    "format": "glb",
+    "size_bytes": 16737944,
+    "path": "assets/biology-medicine/human-heart__3DPX-022787/heart-nih3d.glb"
   },
   {
     "category": "biology-medicine",

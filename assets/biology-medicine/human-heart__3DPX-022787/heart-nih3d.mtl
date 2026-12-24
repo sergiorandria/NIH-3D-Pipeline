@@ -1,0 +1,18 @@
+# Blender 4.5.1 LTS MTL File: 'heart-nih3d.blend'
+# www.blender.org
+
+newmtl tripo_mat_045d8eb0-72ec-4624-9759-a425f321d17a
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd heart_textures/tripo_mat_045d8eb0-72ec-4624-9759-a425f321d17a--BASE COLOR.jpeg
+map_Pm heart_textures/tripo_mat_045d8eb0-72ec-4624-9759-a425f321d17a--METALLIC.jpeg
+map_Pr heart_textures/tripo_mat_045d8eb0-72ec-4624-9759-a425f321d17a--ROUGHNESS.jpeg
+map_Bump -bm 1.000000 heart_textures/tripo_mat_045d8eb0-72ec-4624-9759-a425f321d17a--NORMAL MAP.jpeg

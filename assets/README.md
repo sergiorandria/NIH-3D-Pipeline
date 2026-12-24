@@ -22,7 +22,7 @@ Check `license` per entry before reuse. Source API: `../app.py`.
 | biology-medicine | virus | [3DPX-012859](https://3d.nih.gov/entries/3DPX-012859) | Virus | `aav2-mol-surf-highres-nocolor-print_caution-nih3d.3mf` | 5975802 | CC-BY | downloaded |
 | biology-medicine | bacterium | [3DPX-015726](https://3d.nih.gov/entries/3DPX-015726) | Aetokthonotoxin | `brominelol-cpk-nocolor-repaired-nih3d.3mf` | 317138 | CC-BY | downloaded |
 | biology-medicine | cell | [3DPX-015797](https://3d.nih.gov/entries/3DPX-015797) | Animal Cell | `animal_cell_2.0-nih3d.stl` | 4243184 | CC-BY-NC-SA | downloaded |
-| biology-medicine | human heart | [3DPX-022787](https://3d.nih.gov/entries/3DPX-022787) | Human Heart 3d Model | `heart-nih3d.obj` | 16430484 | Public Domain | downloaded |
+| biology-medicine | human heart | [3DPX-022787](https://3d.nih.gov/entries/3DPX-022787) | Human Heart 3d Model | `heart-nih3d.glb` | 16737944 | Public Domain | downloaded |
 | biology-medicine | skeleton | [3DPX-000361](https://3d.nih.gov/entries/3DPX-000361) | Rat Skeleton | `rat_skeleton_100k-nih3d.stl` | 4999634 | CC-BY | downloaded |
 | biology-medicine | skull | [3DPX-002545](https://3d.nih.gov/entries/3DPX-002545) | Skull | `skull_3-nih3d.stl` | 68741884 | CC-BY | downloaded |
 | biology-medicine | brain | [3DPX-002386](https://3d.nih.gov/entries/3DPX-002386) | Brain | `atrophic_brain_cube_t2_flair_3dfile_300000-nih3d.stl` | 15000084 | CC-BY | downloaded |
